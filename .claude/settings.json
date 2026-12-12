@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(backend/venv/bin/python /tmp/cdp_screenshot.py)",
+      "Bash(backend/venv/bin/python /tmp/cdp_backtest.py)",
+      "Bash(backend/venv/bin/python -c \"import PIL; print\\('PIL', PIL.__version__\\)\")",
+      "Bash(backend/venv/bin/python /tmp/cdp_live_crop.py)",
+      "Bash(xargs kill)",
+      "Bash(pkill -f \"cc-cdp-ai-bot\")",
+      "Bash(../backend/venv/bin/python -m unittest test_bot.py)",
+      "Bash(../backend/venv/bin/python -m unittest test_bot.py -v)"
+    ],
+    "defaultMode": "acceptEdits",
+    "additionalDirectories": [
+      "/tmp",
+      "/private/tmp"
+    ]
+  }
+}

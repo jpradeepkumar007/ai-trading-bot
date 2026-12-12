@@ -1,0 +1,9 @@
+**venv
+venv/
+# ./backend/*.csv
+# ./backend/*.pkl
+# **/__pycache__
+# */backend/__pycache__/
+# **/venv/
+./backend/venv
+**/__pycache__/
